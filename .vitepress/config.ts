@@ -125,7 +125,7 @@ export default withMermaid(defineConfig({
     'design-system/:path*': 'vis/:path*',
   },
   outDir: './dist',
-  srcExclude: ['**/README.md', 'desktop/**', 'artifacts/**', 'media-src/**', 'scripts/**', 'public/**', 'dist/**', 'node_modules/**'],
+  srcExclude: ['**/README.md', 'README.*.md', 'desktop/**', 'artifacts/**', 'media-src/**', 'scripts/**', 'public/**', 'dist/**', 'node_modules/**'],
   cleanUrls: true,
   appearance: true,
   lastUpdated: true,
