@@ -1,0 +1,21 @@
+import * as React from "react"
+import { Input as InputPrimitive } from "@base-ui/react/input"
+import { cn } from "@/lib/utils"
+
+export interface InputProps extends React.ComponentProps<typeof InputPrimitive> {}
+
+function Input({ className, type, ...props }: InputProps) {
+  return (
+    <InputPrimitive
+      type={type}
+      data-slot="input"
+      className={cn("input",
+        "h-[var(--field-control-height)] w-full min-w-0 rounded-[var(--field-radius)] border border-(color:--field-border) bg-nola-ui-field-background px-4 py-1 type-body transition-colors outline-none file:inline-flex file:h-6 file:border-0 file:bg-transparent file:type-body file:font-medium file:text-nola-ui-foreground placeholder:text-nola-ui-muted-foreground    disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-nola-ui-destructive aria-invalid:ring-3 aria-invalid:ring-nola-ui-destructive/20 dark:aria-invalid:border-nola-ui-destructive/50 dark:aria-invalid:ring-nola-ui-destructive/40",
+        className
+      )}
+      {...props}
+    />
+  )
+}
+
+export { Input }
