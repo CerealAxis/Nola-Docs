@@ -4,6 +4,8 @@
 
 [Nola Translator](https://nolax.org/zh-CN/docs) 桌面端和浏览器扩展的使用文档。
 
+[加入 Discord](https://discord.gg/6eqXHVMmXD)，与开发者和其他用户交流。
+
 ## 快速开始
 
 在本地运行文档站，预览修改效果。

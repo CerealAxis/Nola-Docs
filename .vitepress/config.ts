@@ -232,7 +232,10 @@ export default withMermaid(defineConfig({
         ])),
       },
     },
-    socialLinks: [{ icon: 'github', link: repositoryUrl }],
+    socialLinks: [
+      { icon: 'github', link: repositoryUrl },
+      { icon: 'discord', link: 'https://discord.gg/6eqXHVMmXD', ariaLabel: 'Discord' },
+    ],
     externalLinkIcon: true,
     footer: { message: `© Nola Translator · ${license}` },
   },

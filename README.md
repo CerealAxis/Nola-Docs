@@ -4,6 +4,8 @@ English · [简体中文](README.zh-CN.md)
 
 User guides for the [Nola Translator](https://nolax.org/en/docs) desktop app and browser extension.
 
+Join us on [Discord](https://discord.gg/6eqXHVMmXD) to ask questions and share tips.
+
 ## Getting Started
 
 Run the documentation site locally to preview your changes.
